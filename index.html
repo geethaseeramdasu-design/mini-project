@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baking Go</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff8f0;
+}
+
+header{
+    background:#8B4513;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    height:80vh;
+    background:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:3rem;
+    text-shadow:2px 2px 5px black;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin:15px 0;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    font-size:1rem;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:#e68900;
+}
+
+.products{
+    padding:50px 20px;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#8B4513;
+}
+
+.product-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 15px;
+    color:#555;
+}
+
+.card button{
+    margin:10px;
+    padding:10px 15px;
+    background:#8B4513;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    .hero h2{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍞 Baking Go</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Freshly Baked Every Day</h2>
+    <p>Delicious Cakes, Pastries, Cookies & Breads</p>
+    <button onclick="welcome()">Order Now</button>
+</section>
+
+<section class="products">
+    <h2>Our Best Sellers</h2>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rich chocolate cake made fresh daily.</p>
+            <button onclick="buy('Chocolate Cake')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" alt="Bread">
+            <h3>Fresh Bread</h3>
+            <p>Soft and healthy homemade bread.</p>
+            <button onclick="buy('Fresh Bread')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Cupcake">
+            <h3>Cupcakes</h3>
+            <p>Colorful and delicious cupcakes.</p>
+            <button onclick="buy('Cupcakes')">Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Baking Go | Freshly Baked Happiness</p>
+</footer>
+
+<script>
+function welcome(){
+    alert("Welcome to Baking Go! 🍰");
+}
+
+function buy(item){
+    alert("You selected: " + item);
+}
+</script>
+
+</body>
+</html>
